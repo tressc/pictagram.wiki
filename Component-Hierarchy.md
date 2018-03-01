@@ -15,43 +15,35 @@
 
 **Note:** All other components are rendered inside of `MainPage`
 
-## Chirps
-+ `ChirpIndexContainer` + `ChirpIndex`
-  + Route: `/#/dashboard`
-  + State: `chirps`, `users`
+## ImageFeed
++ `ImageFeedContainer` + `ImageIndex`
+  + Route: `/#`
+  + State: `images`, `users`
   + Components:
-      + `ChirpIndexItem`
-        + State: `chirps[:id]`, `users[:id]`
+      + `ImageIndexItem`
+        + State: `images[:id]`, `users[:id]`
 
-![dashboard](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_dashboard_page.png)
+**everything in italics below needs to be refactored**
 
-+ `ProfileIndexContainer` + `ChirpIndex`
-  + Route: `/#/users/:userId`
-  + State: `chirps`, `users`
-  + Components:
-    + `ChirpIndexItem`
-      + State: `chirps[:id]`, `users[:id]`
+_+ `ProfileIndexContainer` + `ImageIndex`_
+  _+ Route: `/#/users/:userId`_
+  _+ State: `images`, `users`_
+  _+ Components:_
+    _+ `ImageIndexItem`_
+      _+ State: `images[:id]`, `users[:id]`_
 
-(same view as dashboard, but with different chirps from the redux store)
+_+ `ImageShowContainer` + `ChirpShow`_
+  _+ Route: `/#/chirps/:chirpId`_
+  _+ State: `chirps[:id]`, `users[:id]`_
 
-+ `ChirpShowContainer` + `ChirpShow`
-  + Route: `/#/chirps/:chirpId`
-  + State: `chirps[:id]`, `users[:id]`
-
-![chirp-show](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_show_chirp_page.png)
-
-+ `ChirpFormContainer` + `ChirpForm`
-  + Route: `/#/chirps/new` and `/#/chirps/:chirpId/edit`
-  + State:`errors.chirpForm`
-
-![chirp-form](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_chirp_form_page.png)
+_+ `ImageFormContainer` + `ChirpForm`_
+  _+ Route: `/#/chirps/new` and `/#/chirps/:chirpId/edit`_
+  _+ State:`errors.chirpForm`_
 
 ## Session
 + `SessionFormContainer` + `SessionForm`
   + Route: `/#/login` and `/#/signup`
   + State: `errors.login`
-
-![session-form](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_session_page.png)
 
 ## UsersSearch
 + `UserSearchIndexContainer` + `UserSearchIndex`
@@ -60,5 +52,3 @@
   + Components:
     + `UserSearchIndexItem`
     + State: none (will be made with separate ajax)
-
-![user-search](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_user_search.png)
