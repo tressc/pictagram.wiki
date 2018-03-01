@@ -10,7 +10,7 @@
         author_id: 11,
         likes: 12,
         current_user_likes: false
-        comments: [47]
+        comment_ids: [47]
       },
       2: {
         id: 2,
@@ -18,7 +18,7 @@
         author_id: 31,
         likes: 40,
         current_user_likes: true
-        comments: [23, 56]
+        comment_ids: [23, 56]
       },
     },
     users: {
