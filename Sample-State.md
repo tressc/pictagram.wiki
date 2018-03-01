@@ -10,7 +10,7 @@
         author_id: 11,
         likes: 12,
         current_user_likes: false
-        comments: [23, 47, 90]
+        comments: [47]
       },
       2: {
         id: 2,
@@ -18,7 +18,7 @@
         author_id: 31,
         likes: 40,
         current_user_likes: true
-        comments: [23, 47, 90, 91, 92, 100]
+        comments: [23, 56]
       },
     },
     users: {
@@ -28,10 +28,27 @@
         img_url: "https://www.google.com/9493.jpg"
       }
       31: {
-        id: 23,
+        id: 31,
         username: "hanna_123",
         img_url: "https://www.google.com/34545.jpg"
       },
+    },
+    comments: {
+      23: {
+            id: 23,
+            body: "great shot!"
+            user_id: 11
+          },
+      47: {
+            id: 47,
+            body: "beautiful"
+            user_id: 31
+          },
+      56: {
+            id: 56,
+            body: "good use of shadow"
+            user_id: 57
+          },
     }
   },
   ui: {
