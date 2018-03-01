@@ -44,3 +44,15 @@
 + `user_id` references `users`  
 + `img_id` references `images`
 + index on `[:img_id, :user_id], unique: true`
+
+## `followings`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `follower_id`     | integer   | not null, indexed, foreign key |
+| `followee_id`     | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
++ `follower_id` references `users`  
++ `followee_id` references `users`
++ index on `[:img_id, :user_id], unique: true`
