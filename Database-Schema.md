@@ -55,4 +55,4 @@
 | `updated_at`      | datetime  | not null                       |
 + `follower_id` references `users`  
 + `followee_id` references `users`
-+ index on `[:img_id, :user_id], unique: true`
++ index on `[:follower_id, :followee_id], unique: true`
