@@ -31,3 +31,16 @@
 + `user_id` references `users`  
 + `img_id` references `images`
 + index on `[:img_id, :user_id], unique: true`
+
+## `comments`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `body`            | string    | not null                       |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `img_id`          | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
++ `user_id` references `users`  
++ `img_id` references `images`
++ index on `[:img_id, :user_id], unique: true`
