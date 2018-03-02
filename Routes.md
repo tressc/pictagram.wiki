@@ -35,8 +35,6 @@
 + `PATCH /api/comments/:id` - edit a comment
 + `DELETE /api/comments/:id` - remove a comment
 
-Note: likes does not include a `GET` route because we will have these routes render the `api/chirps/show.json.jbuilder` view. See [Sample State](sample-state).
-
 ---
 
 ## Frontend Routes
