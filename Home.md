@@ -1,1 +1,1 @@
-Welcome to the instance wiki!
+Welcome to the Pictagram wiki!
