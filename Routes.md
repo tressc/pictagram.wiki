@@ -40,7 +40,7 @@
 ## Frontend Routes
 + `/login`
 + `/signup`
-+ `/feed` - image feed, homepage
++ `/index` - image feed, homepage
 + `/users/:userId` - user profile
 + `/images/new` - create a image
 + `/images/:imageId` - image show (modal)
