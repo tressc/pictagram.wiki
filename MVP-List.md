@@ -1,6 +1,6 @@
 # MVP List
 
-Instance, an Instagram clone, is a social media application that allows users to publicly share images that can be viewed and liked by other users.
+Pictagram, an Instagram clone, is a social media application that allows users to publicly share images that can be viewed and liked by other users.
 
 ### 1. Hosting on Heroku (0.5 days)
 
